@@ -1,0 +1,1 @@
+<?php get_header(); ?><main style='min-height:70vh;padding:80px 24px;font-family:Arial,sans-serif;'><h1>Page not found</h1><p><a href='<?php echo esc_url(home_url('/')); ?>'>Back to home</a></p></main><?php get_footer(); ?>

@@ -1,0 +1,17 @@
+/*
+Theme Name: 1820 Productions Static Theme
+Theme URI: https://example.com/1820-productions-static-theme
+Author: Gayantha Nirmal
+Author URI: https://example.com
+Description: Commercial-ready custom WordPress theme converted from static 1820 Productions HTML pages. Pages are provided as manual page templates for Work, Services, About, Contact, and BTS.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 7.4
+License: Commercial / Client Project
+License URI: https://example.com/license
+Text Domain: eighteen20-productions
+Tags: custom-theme, static-conversion, webflow, portfolio, production
+*/
+
+/* Main theme CSS is loaded from /assets/css/ files to preserve the original design. */
